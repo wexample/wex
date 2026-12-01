@@ -12,7 +12,7 @@ anyio==4.16.0
     #   mcp
     #   sse-starlette
     #   starlette
-astroid==4.3.4
+astroid==4.4.0
     # via pylint
 attrs==26.1.0
     # via
@@ -56,9 +56,9 @@ cffi==2.1.1
     # via
     #   cryptography
     #   pynacl
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-claude-agent-sdk==0.2.187
+claude-agent-sdk==0.2.189
     # via wexample-wex-addon-ai
 click==8.5.1
     # via
@@ -99,9 +99,9 @@ h11==0.16.0
     # via
     #   httpcore2
     #   uvicorn
-httpcore2==2.16.2
+httpcore2==2.17.0
     # via httpx2
-httpx2==2.16.2
+httpx2==2.17.0
     # via mcp
 idna==3.20
     # via
@@ -158,11 +158,11 @@ octodns-cloudflare==2.0.1
     # via wexample-wex-addon-master
 octodns-ovh==1.2.0
     # via wexample-wex-addon-master
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via mcp
 ovh==1.2.0
     # via octodns-ovh
-packaging==26.3
+packaging==26.4
     # via
     #   black
     #   wexample-filestate-python
@@ -172,7 +172,7 @@ pathspec==1.1.1
     # via black
 pika==1.5.0
     # via wexample-queue
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   black
     #   pylint
@@ -195,7 +195,7 @@ pyflakes==4.1.0
     # via autoflake
 pyjwt==2.15.1
     # via mcp
-pylint==4.1.4
+pylint==4.1.5
     # via wexample-wex-addon-dev-python
 pynacl==1.6.2
     # via paramiko
@@ -253,19 +253,19 @@ sqlalchemy==2.1.9
     # via
     #   syrtis-python-client
     #   wexample-orm
-sse-starlette==3.7.0
+sse-starlette==3.7.1
     # via mcp
 starlette==1.10.0
     # via
     #   mcp
     #   sse-starlette
-syrtis-python-client==11.3.1
+syrtis-python-client==11.6.0
     # via wexample-wex-addon-ai
 tomli==2.5.0
     # via
     #   wex (pyproject.toml)
     #   wexample-filestate-python
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via
     #   pylint
     #   wexample-filestate
@@ -297,33 +297,33 @@ tzdata==2026.6
     # via python-dateutil
 urllib3==2.8.0
     # via requests
-uuid-utils==1.2.0
+uuid-utils==1.3.0
     # via wexample-orm
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via mcp
 wcwidth==0.9.5
     # via
     #   wexample-helpers
     #   wexample-prompt
-wexample-api==6.8.17
+wexample-api==6.9.1
     # via
     #   wexample-filestate-git
     #   wexample-filestate-python
     #   wexample-wex-addon-ai
     #   wexample-wex-addon-dev-javascript
     #   wexample-wex-addon-dev-python
-wexample-app==19.8.2
+wexample-app==19.9.0
     # via
     #   wexample-cli
     #   wexample-queue
     #   wexample-wex-core
-wexample-cli==2.3.7
+wexample-cli==2.3.9
     # via wexample-wex-core
-wexample-config==7.2.14
+wexample-config==7.2.16
     # via wexample-filestate
-wexample-event==8.0.17
+wexample-event==8.0.19
     # via wexample-filestate
-wexample-file==9.5.0
+wexample-file==9.5.2
     # via
     #   wexample-filestate
     #   wexample-wex-addon-process
@@ -337,7 +337,7 @@ wexample-filestate==19.0.1
     #   wexample-filestate-symfony
     #   wexample-migration
     #   wexample-wex-core
-wexample-filestate-git==9.10.0
+wexample-filestate-git==9.10.1
     # via wexample-wex-core
 wexample-filestate-javascript==7.0.0
     # via wexample-wex-addon-dev-javascript
@@ -345,11 +345,11 @@ wexample-filestate-php==7.0.0
     # via
     #   wexample-filestate-symfony
     #   wexample-wex-addon-dev-php
-wexample-filestate-python==10.0.0
+wexample-filestate-python==10.1.0
     # via wexample-wex-addon-dev-python
 wexample-filestate-symfony==3.0.0
     # via wexample-wex-addon-dev-php
-wexample-helpers==20.10.0
+wexample-helpers==20.12.0
     # via
     #   syrtis-python-client
     #   wexample-api
@@ -364,37 +364,37 @@ wexample-helpers==20.10.0
     #   wexample-prompt
     #   wexample-queue
     #   wexample-runner
-wexample-helpers-git==7.4.0
+wexample-helpers-git==7.4.2
     # via
     #   wexample-filestate-git
     #   wexample-wex-core
-wexample-helpers-yaml==7.0.14
+wexample-helpers-yaml==7.0.16
     # via
     #   wexample-app
     #   wexample-filestate
-wexample-migration==10.2.6
+wexample-migration==10.2.8
     # via wexample-wex-addon-app
-wexample-orm==2.1.3
+wexample-orm==2.1.5
     # via syrtis-python-client
-wexample-prompt==17.0.0
+wexample-prompt==17.0.2
     # via
     #   wexample-api
     #   wexample-cli
     #   wexample-filestate
-wexample-queue==2.1.6
+wexample-queue==2.1.8
     # via wexample-wex-addon-process
-wexample-runner==10.2.3
+wexample-runner==10.2.5
     # via
     #   wexample-filestate
     #   wexample-wex-addon-app
-wexample-wex-addon-ai==19.3.1
+wexample-wex-addon-ai==19.4.1
     # via
     #   wex (pyproject.toml)
     #   wexample-wex-addon-dev-javascript
     #   wexample-wex-addon-dev-php
     #   wexample-wex-addon-dev-python
     #   wexample-wex-addon-master
-wexample-wex-addon-app==35.11.0
+wexample-wex-addon-app==36.4.0
     # via
     #   wex (pyproject.toml)
     #   wexample-wex-addon-ai
@@ -409,35 +409,35 @@ wexample-wex-addon-app==35.11.0
     #   wexample-wex-addon-services-db
     #   wexample-wex-addon-services-monitoring
     #   wexample-wex-addon-services-platform
-wexample-wex-addon-dev-css==6.0.116
+wexample-wex-addon-dev-css==6.0.121
     # via wex (pyproject.toml)
-wexample-wex-addon-dev-javascript==8.15.1
+wexample-wex-addon-dev-javascript==8.15.6
     # via
     #   wex (pyproject.toml)
     #   wexample-wex-addon-dev-php
-wexample-wex-addon-dev-php==13.0.1
+wexample-wex-addon-dev-php==13.1.3
     # via wex (pyproject.toml)
-wexample-wex-addon-dev-python==15.11.1
+wexample-wex-addon-dev-python==15.11.7
     # via wex (pyproject.toml)
-wexample-wex-addon-filestate==6.2.31
+wexample-wex-addon-filestate==6.2.33
     # via wex (pyproject.toml)
-wexample-wex-addon-master==11.6.12
+wexample-wex-addon-master==11.7.2
     # via wex (pyproject.toml)
-wexample-wex-addon-package==8.0.5
+wexample-wex-addon-package==8.0.10
     # via wex (pyproject.toml)
-wexample-wex-addon-process==5.1.27
+wexample-wex-addon-process==5.1.32
     # via
     #   wex (pyproject.toml)
     #   wexample-wex-addon-ai
-wexample-wex-addon-services-collab==11.10.25
+wexample-wex-addon-services-collab==11.10.30
     # via wex (pyproject.toml)
-wexample-wex-addon-services-db==12.7.25
+wexample-wex-addon-services-db==12.7.30
     # via wex (pyproject.toml)
-wexample-wex-addon-services-monitoring==7.11.25
+wexample-wex-addon-services-monitoring==7.12.0
     # via wex (pyproject.toml)
-wexample-wex-addon-services-platform==13.5.19
+wexample-wex-addon-services-platform==13.5.24
     # via wex (pyproject.toml)
-wexample-wex-core==31.4.12
+wexample-wex-core==32.0.0
     # via
     #   wex (pyproject.toml)
     #   wexample-wex-addon-app
