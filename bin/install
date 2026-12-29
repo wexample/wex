@@ -43,14 +43,14 @@ else
     # Create new virtual environment with copied binaries (not symlinks)
     echo "Creating new virtual environment..."
     PYTHON_BIN=""
-    for py in python3.13 python3.12 python3.11; do
+    for py in python3.14 python3.13 python3.12 python3.11; do
         if command -v "$py" >/dev/null 2>&1; then
             PYTHON_BIN=$(command -v "$py")
             break
         fi
     done
     if [ -z "$PYTHON_BIN" ]; then
-        echo "Error: python3.11+ is required but not found (tried python3.13, python3.12, python3.11)" >&2
+        echo "Error: python3.11+ is required but not found (tried python3.14, python3.13, python3.12, python3.11)" >&2
         exit 1
     fi
     echo "Using $PYTHON_BIN"
